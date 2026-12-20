@@ -1,8 +1,8 @@
 // Il database della partita sta su Supabase (20/12): i telefoni chiamano le funzioni direttamente, senza Netlify.
 // La chiave qui sotto è quella pubblica di Supabase (anon o publishable): è fatta per stare nel browser.
 window.DB = (function () {
-  const URL = "SUPABASE_URL_QUI";
-  const KEY = "SUPABASE_KEY_QUI";
+  const URL = "https://cvzonhuupedkzactrgzy.supabase.co";
+  const KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImN2em9uaHV1cGVka3phY3RyZ3p5Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc3ODkxODAsImV4cCI6MjExMzM2NTE4MH0.oakLuBWNXMHoWNkalapEHx33blKzbVYGKcjo2Fbw9GA";
 
   // Solo queste funzioni si possono chiamare, con questi parametri (come prima in netlify/functions/api.mjs).
   const FN = {
